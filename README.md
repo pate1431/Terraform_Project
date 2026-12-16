@@ -60,7 +60,7 @@ The `aws-azure-public-ip` output is declared in `output.tf` with `azurerm_linux_
 
 | Variable | Default | Purpose |
 | --- | --- | --- |
-| `fellowUser` | `["meet", "vedant", "harshil"]` | Names for AWS IAM users |
+| `fellowUser` | `["meet", "vedant", "harshil", "sneh"]` | Names for AWS IAM users |
 | `buscketName` | `"bucketNo"` | Base value for AWS S3 bucket resources |
 | `resourceGrpName` | `"resourceGrpMain"` | Azure resource group name |
 | `resourceGrpLocation` | `"canada-central"` | Azure resource group location |
